@@ -1,8 +1,9 @@
-This workflow is used for calculating the base coverage (read depth) for multiple alignment files in the BAM format. The pipeline will calculate the aggregated coverage across all the input BAM files for each of the bases in the genome.
+This workflow is used for calculating the base coverage (read depth) from multiple alignment files in the BAM format. The pipeline will calculate the aggregated coverage across all the input BAM files for each of the bases in the genome.
 
 # Dependencies
 Samtools  
-BedTools
+BedTools  
+Bgzip
 
 # Docker image
 The best way of running this pipeline is by using the following Docker image: 
@@ -15,3 +16,25 @@ The configuration file that can be used with this pipeline can be found [here](h
 This workflow is implemented in the script named [cov_per_base.nf](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/workflows/cov_per_base.nf)
 
 # Usage
+```
+nextflow -C cov_per_base.config run cov_per_base.nf --file <aln_paths.txt> --genome <genome.txt> --window <int>'
+```
+## Parameters
+### --file
+This is a text file with the paths of the BAM files that will be analysed. For example:
+```
+/path/to/input.bam
+/path/to/input1.bam
+...
+```
+### --genome
+This text file is required by Bedtools and contains two tab-separated columns:
+```
+<chromosome names>\t<sizes> 
+```
+For example:
+```
+chr1  248956422
+chr2  242193529
+...
+```
