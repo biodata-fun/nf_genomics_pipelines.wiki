@@ -6,4 +6,5 @@ All pipelines are based on Nextflow https://www.nextflow.io/. Each of the workfl
 Please note that this is a work in progress and maturity status of each of the pipelines described here is different.
 
 ## Alignment files (BAM files)
-This subsection contains the documentation for pipelines analysing the alignment files in the BAM, CRAM format
+This subsection contains the documentation for pipelines analysing the alignment files in the BAM, CRAM format:  
+* [cov_per_base.nf]()
