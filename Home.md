@@ -1,2 +1,7 @@
-Welcome to the nf_genomics_pipelines wiki!
-This is a test
+# Welcome to the nf_genomics_pipelines wiki!
+
+This page contains the basic information to run the workflows (or pipelines) included in this repository.
+All pipelines are based on Nextflow https://www.nextflow.io/. Each of the workflows has its own page where the specifics of each of the pipelines is explained.
+
+Please note that this is a work in progress and maturity status of each of the pipelines described here is different.
+
