@@ -42,3 +42,15 @@ chr2  242193529
 This is an integer representing the size in bases of the genomic windows used for dividing the genome. Each of the windows will be analysed in parallel so the time taken for calculating the coverage is reasonable.
 
 # Output
+This workflow will generate a gzipped file inside a directory named `results/`. This file has the following format:
+```
+chr1       1       6
+chr1       2       12
+chr1       3       20
+chr1       4       26
+chr1       5       43
+chr1       6       56
+chr1       7       58
+chr1       8       76
+```
+Where the second column is the base position and the third column contains the aggregated coverage for all BAM files specified in the file used with the `--file` parameter
