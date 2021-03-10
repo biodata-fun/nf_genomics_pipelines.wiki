@@ -2,7 +2,7 @@ This workflow is used for calculating the base coverage (read depth) from multip
 
 # Dependencies
 Samtools  
-BedTools  
+Bedtools  
 Bgzip
 
 # Docker image
@@ -38,3 +38,7 @@ chr1  248956422
 chr2  242193529
 ...
 ```
+### --window
+This is an integer representing the size in bases of the genomic windows used for dividing the genome. Each of the windows will be analysed in parallel so the time taken for calculating the coverage is reasonable.
+
+# Output
