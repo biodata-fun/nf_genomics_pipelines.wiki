@@ -7,5 +7,5 @@ Please note that this is a work in progress and maturity status of each of the p
 
 ## Alignment files (BAM files)
 This subsection contains the documentation for pipelines analysing the alignment files in the BAM, CRAM format:  
-* [cov_per_base.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/This-is-another-test)
+* [cov_per_base.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/cov_per_base.nf)
 * [convert2bam.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/convert2bam.nf)
