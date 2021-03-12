@@ -7,6 +7,12 @@ The best way of running this pipeline is by using the following Docker image: ht
 The configuration file that can be used with this pipeline can be found [here](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/nf_config/convert2bam.config)
 # Nextflow workflow
 This workflow is implemented in the script named [convert2bam.nf](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/workflows/convert2bam.nf)
+# Usage
+```
+nextflow -C convert2bam.config run convert2bam.nf --input '*.cram'
+```
+## Parameters
+
 
 
 
