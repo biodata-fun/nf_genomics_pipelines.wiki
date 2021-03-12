@@ -12,9 +12,12 @@ This workflow is implemented in the script named [convert2bam.nf](https://github
 nextflow -C convert2bam.config run convert2bam.nf --input '*.cram'
 ```
 ## Parameters
-
-
-
+### --input
+Used to specify the directory containing the `CRAM` files.  
+**Note:** The single quotes are necessary 
+# Output
+The `BAM` files resulting after converting the `CRAM` files can be found in a directory named:  
+`converted_bam/`
 
 
 
