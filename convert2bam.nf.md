@@ -3,5 +3,13 @@ This workflow is used to convert one or multiple files in the CRAM format to the
 Samtools
 # Docker image
 The best way of running this pipeline is by using the following Docker image: https://hub.docker.com/r/elowy01/samtools
+# Nextflow configuration file
+The configuration file that can be used with this pipeline can be found [here](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/nf_config/convert2bam.config)
+# Nextflow workflow
+This workflow is implemented in the script named [convert2bam.nf](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/workflows/convert2bam.nf)
+
+
+
+
 
 
