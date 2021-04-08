@@ -12,4 +12,4 @@ This subsection contains the documentation for pipelines analysing the alignment
 
 ## File tracking
 This subsection contains documentation on pipelines used for file tracking, i.e. calculating MD5s:
-* [run_md5.nf] ()
+* [run_md5.nf] (https://github.com/biodata-fun/nf_genomics_pipelines/wiki/run_md5.nf)
