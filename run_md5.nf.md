@@ -16,8 +16,10 @@ This workflow is implemented in the script named [run_md5.nf](https://github.com
 
 # Usage
 ```
-nextflow -C cov_per_base.config run run_md5.nf --file <aln_paths.txt> --genome <genome.txt> --window <int>'
+nextflow -C run_md5.config run run_md5.nf --list <path_list.txt> --cpus <int>'
 ```
-
+## Parameters
+### --list
+List of file paths that will be analysed. Each path on a new line
 
 
