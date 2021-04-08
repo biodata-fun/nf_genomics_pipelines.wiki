@@ -14,5 +14,10 @@ The configuration file that can be used with this pipeline can be found here
 # Nextflow workflow
 This workflow is implemented in the script named [run_md5.nf](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/workflows/run_md5.nf)
 
+# Usage
+```
+nextflow -C cov_per_base.config run run_md5.nf --file <aln_paths.txt> --genome <genome.txt> --window <int>'
+```
+
 
 
