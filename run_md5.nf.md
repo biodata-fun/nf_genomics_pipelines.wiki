@@ -16,7 +16,7 @@ This workflow is implemented in the script named [run_md5.nf](https://github.com
 
 # Usage
 ```
-nextflow -C run_md5.config run run_md5.nf --list <path_list.txt> --cpus <int>'
+nextflow -C run_md5.config run run_md5.nf --list <path_list.txt> --cpus <int>
 ```
 ## Parameters
 ### --list
