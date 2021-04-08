@@ -21,5 +21,8 @@ nextflow -C run_md5.config run run_md5.nf --list <path_list.txt> --cpus <int>'
 ## Parameters
 ### --list
 List of file paths that will be analysed. Each path on a new line
+### --cpus
+Number of cpus this workflow will use. The more CPUs the quicker the calculation will be done
+
 
 
