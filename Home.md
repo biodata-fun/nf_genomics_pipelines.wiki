@@ -9,3 +9,7 @@ Please note that this is a work in progress and maturity status of each of the p
 This subsection contains the documentation for pipelines analysing the alignment files in the BAM, CRAM format:  
 * [cov_per_base.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/cov_per_base.nf)
 * [convert2bam.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/convert2bam.nf)
+
+## File tracking
+This subsection contains documentation on pipelines used for file tracking, i.e. calculating MD5s:
+* [run_md5.nf] ()
