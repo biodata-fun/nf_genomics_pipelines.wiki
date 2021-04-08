@@ -24,5 +24,7 @@ List of file paths that will be analysed. Each path on a new line
 ### --cpus
 Number of cpus this workflow will use. The more CPUs the quicker the calculation will be done
 
-
+# Output
+The workflow will create a .txt file with the MD5 hash for each of the files being analysed.
+These .txt files will be put in a directory named `result_md5`
 
