@@ -12,7 +12,7 @@ This subsection contains the documentation for pipelines analysing the alignment
 
 ## VCF files
 This subsection contains the documentation for pipelines manipulating VCF files
-* [normalization.nf]()
+* [normalization.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/normalization.nf)
 
 ## File tracking
 This subsection contains documentation on pipelines used for file tracking, i.e. calculating MD5s:
