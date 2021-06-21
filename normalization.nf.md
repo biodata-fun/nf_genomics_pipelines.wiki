@@ -23,6 +23,10 @@ bcftools sort out.norm.decomp.$vt.vcf.gz -o out.norm.decomp.$vt.sort.vcf.gz -Oz
 ```
 vt uniq $vcf | bgzip -c > out.norm.decomp.$vt.sort.uniq.vcf.gz
 ```
+# Docker image
+The best way of running this pipeline is by using the following Docker image: 
+https://hub.docker.com/repository/docker/elowy01/normalization
+
 # Nextflow configuration file
 The configuration file that can be used with this pipeline can be found [here](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/nf_config/normalization.config)
 
