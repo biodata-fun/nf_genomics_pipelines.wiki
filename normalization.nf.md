@@ -15,7 +15,7 @@ vcflib vcfallelicprimitives -k -g out.norm.vcf.gz |bgzip -c > out.norm.decomp.vc
 
 * Sort the resulting VCF
 	bcftools sort out.norm.decomp.$vt.vcf.gz -o out.norm.decomp.$vt.sort.vcf.gz -Oz
-*
+* Drops duplicate variants using vt uniq
 vt uniq $vcf | bgzip -c > out.norm.vcf.gz
 
 
