@@ -21,7 +21,7 @@ bcftools sort out.norm.decomp.$vt.vcf.gz -o out.norm.decomp.$vt.sort.vcf.gz -Oz
 ```
 * Drops duplicate variants using vt uniq
 ```
-vt uniq $vcf | bgzip -c > out.norm.vcf.gz
+vt uniq $vcf | bgzip -c > out.norm.decomp.$vt.sort.uniq.vcf.gz
 ```
 
 
