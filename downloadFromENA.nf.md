@@ -1,6 +1,6 @@
-This workflow is used to download files from the European Nucleotide Archive [(ENA)](https://www.ebi.ac.uk/ena/browser/home).
-This tool uses two different programs for accessing and downloading the files: `wget` or `ascp` (the Aspera command line tool). `ascp` is generally faster but the choice depends on the user.
-This workflow will calculate the MD5sum value of the downloaded file so file integrity can be checked
+This workflow is used to download files from the European Nucleotide Archive [(ENA)](https://www.ebi.ac.uk/ena/browser/home).  
+This tool uses two different programs for accessing and downloading the files: `wget` or `ascp` (the Aspera command line tool).`ascp` is generally faster but the choice depends on the user.  
+This workflow will also calculate the `md5sum` values of the downloaded files so the file integrity can be checked.
 
 # Dependencies
 * [wget](https://www.gnu.org/software/wget/)
@@ -25,5 +25,10 @@ This file needs to follow the format:
 /vol1/ERZ454/ERZ454001/ERR1457180.cram,/target/dir/ERR1457180.cram
 ```
 Where the line with the header (`url,dest`) is necessary and the first column is the file location in the ENA directory structure and the second contains the target destination for the downloaded file.
+
+### --wget true|false
+If true, then the file will be downloaded using `wget`
+### --ascp  true|false
+If true, then the file will be downloaded using `aspera` (recommended)
 # Output
 The file/s retrieved from the ENA will be placed in the paths specified with the second column of the csv file specified by the `--file` parameter. Also, a directory named `MD5DIR` will be used to put the `md5sum` output. 
