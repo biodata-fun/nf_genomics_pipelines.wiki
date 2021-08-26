@@ -11,7 +11,7 @@ This workflow will also calculate the `md5sum` values of the downloaded files so
 The configuration file that can be used with this pipeline can be found [here](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/nf_config/downloadFromENA.config)
 
 # Nextflow workflow
-This workflow is implemented in the script named [downloadFromENA.nf]()
+This workflow is implemented in the script named [downloadFromENA.nf](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/workflows/downloadFromENA.nf)
 
 # Usage
 ```
@@ -19,16 +19,16 @@ nextflow -C downloadFromENA.config run downloadFromENA.nf --file file_paths.csv
 ```
 ## Parameters
 ### --file
-This file needs to follow the format:
+This parameter is used to specify the files to be downloaded from the archives. This file needs to follow the format:
 ```
 'url,dest'
 /vol1/ERZ454/ERZ454001/ERR1457180.cram,/target/dir/ERR1457180.cram
 ```
-Where the line with the header (`url,dest`) is necessary and the first column is the file location in the ENA directory structure and the second contains the target destination for the downloaded file.
+Where the line with the header (`url,dest`) is necessary, the first column is the file location in the ENA directory structure and the second contains the target destination for the downloaded file.
 
 ### --wget true|false
 If true, then the file will be downloaded using `wget`
 ### --ascp  true|false
 If true, then the file will be downloaded using `aspera` (recommended)
 # Output
-The file/s retrieved from the ENA will be placed in the paths specified with the second column of the csv file specified by the `--file` parameter. Also, a directory named `MD5DIR` will be used to put the `md5sum` output. 
+The file/s retrieved from the ENA will be placed in the paths specified with the second column of the csv file specified by the `--file` parameter. Also, a directory named `MD5DIR` will be used to put the `md5sum` output.
