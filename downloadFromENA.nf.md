@@ -8,7 +8,7 @@ This workflow will also calculate the `md5sum` values of the downloaded files so
 * [md5](https://en.wikipedia.org/wiki/Md5sum#:~:text=md5sum%20is%20a%20computer%20program,digital%20fingerprint%20of%20a%20file.&text=Most%20commonly%2C%20md5sum%20is%20used,error%20or%20non%2Dmalicious%20meddling.) 
 
 # Nextflow configuration file
-The configuration file that can be used with this pipeline can be found [here]()
+The configuration file that can be used with this pipeline can be found [here](https://github.com/biodata-fun/nf_genomics_pipelines/blob/main/nf_config/downloadFromENA.config)
 
 # Nextflow workflow
 This workflow is implemented in the script named [downloadFromENA.nf]()
