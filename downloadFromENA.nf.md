@@ -1,5 +1,6 @@
 This workflow is used to download files from the European Nucleotide Archive [(ENA)](https://www.ebi.ac.uk/ena/browser/home).
-This tool uses two different programs for accessing and downloading the files: `wget` or `ascp` (the Aspera command line tool). `ascp` is generally faster but the choice depends on the user
+This tool uses two different programs for accessing and downloading the files: `wget` or `ascp` (the Aspera command line tool). `ascp` is generally faster but the choice depends on the user.
+This workflow will calculate the MD5sum value of the downloaded file so file integrity can be checked
 
 # Dependencies
 * [wget](https://www.gnu.org/software/wget/)
@@ -8,3 +9,21 @@ This tool uses two different programs for accessing and downloading the files: `
 
 # Nextflow configuration file
 The configuration file that can be used with this pipeline can be found [here]()
+
+# Nextflow workflow
+This workflow is implemented in the script named [downloadFromENA.nf]()
+
+# Usage
+```
+nextflow -C downloadFromENA.config run downloadFromENA.nf --file file_paths.csv
+```
+## Parameters
+### --file
+This file needs to follow the format:
+```
+'url,dest'
+/vol1/ERZ454/ERZ454001/ERR1457180.cram,/target/dir/ERR1457180.cram
+```
+Where the line with the header (`url,dest`) is necessary and the first column is the file location in the ENA directory structure and the second contains the target destination for the downloaded file.
+# Output
+The file/s retrieved from the ENA will be placed in the paths specified with the second column of the csv file specified by the `--file` parameter. Also, a directory named `MD5DIR` will be used to put the `md5sum` output. 
