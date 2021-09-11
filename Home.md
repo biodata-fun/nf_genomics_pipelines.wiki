@@ -13,6 +13,7 @@ This subsection contains the documentation for pipelines analysing the alignment
 ## VCF files
 This subsection contains the documentation for pipelines manipulating VCF files
 * [normalization.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/normalization.nf)
+* [split_into_chros.nf](https://github.com/biodata-fun/nf_genomics_pipelines/wiki/split_into_chros.nf)
 
 ## File handling
 ### File tracking
